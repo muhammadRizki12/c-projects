@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1641827196 source:e:\c-c++\buuble_sort\main.c
+	<stdio.h>
+	<stdlib.h>
+

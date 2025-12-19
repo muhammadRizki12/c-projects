@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1648507016 source:e:\c-c++\infix_ke_postfix\main.cpp
+	<iostream>
+	<sstream>
+	<stack>
+	<limits>
+	<string>
+

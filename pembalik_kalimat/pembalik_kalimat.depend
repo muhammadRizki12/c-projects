@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1648507226 source:e:\c-c++\pembalik_kalimat\main.c
+	<stdio.h>
+	<conio.h>
+	<string.h>
+

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1648506810 source:e:\c-c++\operasi_postfix\main.cpp
+	<iostream>
+	<string.h>
+	<bits/stdc++.h>
+
